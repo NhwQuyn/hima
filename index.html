@@ -1,1 +1,270 @@
 
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050914">
+<meta name="description" content="Personal Profile - Nguyen Le Thanh Loc">
+
+<title>Nguyen Le Thanh Loc | Personal Profile</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background"></div>
+<div class="glow one"></div>
+<div class="glow two"></div>
+
+<main class="page">
+
+<article class="profile">
+
+    <div class="cover"></div>
+
+    <div class="content">
+
+        <!-- AVATAR -->
+        <div class="avatar-area">
+
+            <div class="avatar">
+                <img
+                    src="https://cdn.upanhlaylink.com/i/7KlbleXR.jpeg"
+                    alt="Nguyen Le Thanh Loc"
+                >
+            </div>
+
+            <div class="status">
+                <i class="fa-solid fa-circle"></i>
+                ONLINE
+            </div>
+
+        </div>
+
+        <!-- IDENTITY -->
+        <div class="identity">
+
+            <h1 class="name">
+                Nguyen Le Thanh Loc
+                <i class="fa-solid fa-circle-check verified"></i>
+            </h1>
+
+            <p class="username">
+                @nglethloc · Personal Profile
+            </p>
+
+        </div>
+
+        <!-- BIO -->
+        <div class="description">
+
+            <strong>WELCOME TO MY SPACE</strong>
+
+            <br>
+
+            Hello! I'm Thanh Loc from Hue, Vietnam.
+            I'm interested in Information Technology,
+            Website Development, Programming and
+            Digital Creativity.
+
+            <br>
+
+            <span class="highlight">
+                Constantly learning, exploring and creating.
+            </span>
+
+        </div>
+
+        <!-- PERSONAL INFORMATION -->
+        <section class="section">
+
+            <h2 class="section-title">
+                <i class="fa-solid fa-user"></i>
+                PERSONAL INFORMATION
+            </h2>
+
+            <div class="info-grid">
+
+                <div class="info-item">
+                    <span>LOCATION</span>
+                    <strong>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Hue, Vietnam
+                    </strong>
+                </div>
+
+                <div class="info-item">
+                    <span>INTEREST</span>
+                    <strong>Information Technology</strong>
+                </div>
+
+                <div class="info-item">
+                    <span>PERSONALITY</span>
+                    <strong>Curious & Creative</strong>
+                </div>
+
+                <div class="info-item">
+                    <span>STATUS</span>
+                    <strong>Learning & Growing</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SOCIAL LINKS -->
+        <section class="section">
+
+            <h2 class="section-title">
+                <i class="fa-solid fa-link"></i>
+                FIND ME ON
+            </h2>
+
+            <div class="socials">
+
+                <a class="social tiktok"
+                   href="https://www.tiktok.com/@nglethloc"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="TikTok"
+                   title="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+                <a class="social facebook"
+                   href="https://facebook.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Facebook"
+                   title="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a class="social github"
+                   href="https://github.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="GitHub"
+                   title="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a class="social telegram"
+                   href="https://t.me/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Telegram"
+                   title="Telegram">
+                    <i class="fa-brands fa-telegram"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- MUSIC PLAYER -->
+        <section class="section">
+
+            <h2 class="section-title">
+                <i class="fa-solid fa-headphones"></i>
+                NOW PLAYING
+            </h2>
+
+            <div class="music">
+
+                <div class="music-top">
+
+                    <div class="music-cover">
+                        <i class="fa-solid fa-music"></i>
+                    </div>
+
+                    <div class="music-info">
+                        <strong id="songName">My Favorite Song</strong>
+                        <span id="songArtist">Personal Playlist</span>
+                    </div>
+
+                    <button
+                        class="play-btn"
+                        id="playBtn"
+                        aria-label="Play music"
+                        type="button"
+                    >
+                        <i class="fa-solid fa-play"></i>
+                    </button>
+
+                </div>
+
+                <div class="music-bottom">
+
+                    <span id="currentTime">0:00</span>
+
+                    <div
+                        class="progress"
+                        id="progress"
+                        role="slider"
+                        aria-label="Music progress"
+                        tabindex="0"
+                        aria-valuemin="0"
+                        aria-valuemax="100"
+                        aria-valuenow="0"
+                    >
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+
+                    <span id="duration">0:00</span>
+
+                </div>
+
+                <!-- ONLINE AUDIO - NO music.mp3 -->
+                <audio
+                    id="audio"
+                    src="https://files.catbox.moe/8g71n0.mp3"
+                    preload="metadata"
+                ></audio>
+
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <span>
+                DESIGNED WITH <strong>♥</strong>
+            </span>
+
+            <span class="clock-area">
+
+                <i
+                    class="fa-solid fa-hourglass-start"
+                    id="hourglass"
+                    aria-label="Hourglass animation"
+                ></i>
+
+                <span class="clock" id="clock">00:00:00</span>
+
+            </span>
+
+            <span>
+                © <span id="year"></span>
+            </span>
+
+        </footer>
+
+    </div>
+
+</article>
+
+</main>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
